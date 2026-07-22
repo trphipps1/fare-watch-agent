@@ -1,0 +1,11 @@
+{
+  "origin": "SFO",
+  "destination": "LHR",
+  "departDate": "2026-10-15",
+  "cabin": "economy",
+  "targetAmount": 320,
+  "currency": "USD",
+  "pollSeconds": 2,
+  "provider": "mock",
+  "allowNonRefundable": false
+}

@@ -1,0 +1,4 @@
+dist/
+node_modules/
+approvals/
+fare-watch-state.json

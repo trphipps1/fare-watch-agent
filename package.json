@@ -1,0 +1,25 @@
+{
+  "name": "@levelfare/fare-watch-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reference implementation of the fare-watch pattern: an agent watches a route, a human approves, a deterministic API books. Never books without approval.",
+  "license": "MIT",
+  "homepage": "https://www.levelfare.com/guides/ai-agent-watches-fares-books-at-your-price/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/trphipps1/fare-watch-agent.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc --noEmit && tsc",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "demo": "npm run build && node dist/src/cli.js watch"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.9",
+    "typescript": "^5.8.3"
+  }
+}
